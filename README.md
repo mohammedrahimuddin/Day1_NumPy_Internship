@@ -330,3 +330,49 @@ Note: Used a small educational review dataset.
 Completed six practicals covering machine learning evaluation,
 regularisation, model serialization, API deployment,
 sentiment classification and responsible AI.
+
+# Week 5 – Local LLMs, Vector Databases & AI Applications
+
+## Day 1 – Running LLMs Locally with Ollama
+
+### Objective
+To understand how to run Large Language Models locally using Ollama and integrate them with Python applications.
+
+### Tasks Completed
+- Installed and configured Ollama on Windows.
+- Downloaded and executed Llama 3.2 (3B) locally.
+- Tested local LLM inference using different prompts.
+- Tested five different prompts covering AI, Machine Learning, Python programming, chatbots and career guidance.
+- Verified Ollama API using localhost:11434.
+- Integrated Ollama with Python using the Requests library.
+- Implemented custom system prompts.
+- Downloaded and tested Qwen 2.5 (3B).
+- Compared Llama 3.2 and Qwen 2.5 using three identical questions.
+- Recorded response times and qualitative observations.
+
+### Tools & Technologies
+- Python
+- Ollama
+- Llama 3.2 (3B)
+- Qwen 2.5 (3B)
+- Requests
+- REST API
+- Visual Studio Code
+- Git and GitHub
+
+### Practical Files
+- `ollama_test.py`
+- `model_comparison.py`
+- `day1_model_comparison.md`
+
+### Model Comparison Results
+
+| Model | Test Questions | Average Response Time |
+|---|---:|---:|
+| Llama 3.2 (3B) | 3 | 11.94 seconds |
+| Qwen 2.5 (3B) | 3 | 48.09 seconds |
+
+*Note: Average response times are calculated from one test run and may vary.*
+
+### Outcome
+Successfully configured local LLM inference using Ollama, integrated the models with Python, implemented custom system prompts and compared two local language models based on response quality and generation time.
